@@ -2,12 +2,15 @@
 
 NEUON is a Linux desktop assistant built with Java 21, JavaFX, and Groq. Its interface brings the chat, workspace, command output, and system monitor into one window. It also supports voice input and spoken replies.
 
+![NEUON’s JavaFX window with its hardware monitor, sample workspace, and chat and command output panels](docs/screenshots/desktop.webp)
+
 ## Run on Linux
 
 Install JDK 21 and Maven on a Linux machine with a graphical session. From the repository root:
 
 ```bash
 mvn clean verify
+mkdir -p ~/Desktop/workspace
 export GROQ_API_KEY='<your Groq API key>'
 mvn javafx:run
 ```
